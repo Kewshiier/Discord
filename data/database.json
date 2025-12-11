@@ -1,0 +1,19 @@
+{
+  "warnings": {},
+  "levels": {},
+  "tickets": {},
+  "polls": {},
+  "giveaways": {
+    "1448644699710816319": {
+      "prize": "Mobil",
+      "endTime": 1765454271189,
+      "winnerCount": 5,
+      "participants": [],
+      "ended": true,
+      "messageId": "1448644699710816319",
+      "channelId": "1365728553605267597"
+    }
+  },
+  "tempRoles": {},
+  "config": {}
+}

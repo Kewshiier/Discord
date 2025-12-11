@@ -1,0 +1,18 @@
+{
+  "prefix": "!",
+  "welcomeChannelName": "welcome",
+  "logChannelName": "logs",
+  "ticketCategoryName": "tickets",
+  "moderatorRoleName": "Moderator",
+  "colors": {
+    "success": "0x00FF00",
+    "error": "0xFF0000",
+    "info": "0x5865F2",
+    "warning": "0xFFFF00"
+  },
+  "leveling": {
+    "xpPerMessage": 15,
+    "xpCooldown": 60000,
+    "levelMultiplier": 100
+  }
+}
